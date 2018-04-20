@@ -291,7 +291,8 @@ def apt_run(task,
             max_parallel_jobs=5,
             ask_confirmation=True,
             only_scripts=False,
-            tmp_dir=None):
+            tmp_dir=None,
+	    python_args=None):
     """APT run file.
 
     Args:
@@ -326,6 +327,7 @@ def apt_run(task,
         ask_confirmation: whether or not to ask for confirmation before launching (True by default).
         only_scripts: will only create the scripts and won't launch on the cluster (False by default).
         tmp_dir: where to put the pbs launcher files (default is /sequoia/data1/username/tmp/)
+	python_args: PR.
     """
 
     # Deal with default parameters.
