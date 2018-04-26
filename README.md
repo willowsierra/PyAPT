@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/willowsierra/PyAPT/?branch=master)](https://travis-ci.org/willowsierra/PyAPT)
+[![Build Status](https://travis-ci.org/willowsierra/PyAPT.svg?branch=master)](https://travis-ci.org/willowsierra/PyAPT)
 
 # Documentation for PyAPT
 
