@@ -1,9 +1,5 @@
 language: python
 
-env:
-  global:
-    - CONDA_DEPENDENCIES="pytest"
-
 matrix:
   include:
     - env: PYTHON_VERSION=2.7
