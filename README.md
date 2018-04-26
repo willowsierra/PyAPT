@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/windows7lover/RegularizedNonlinearAcceleration.svg?branch=master)](https://travis-ci.org/windows7lover/RegularizedNonlinearAcceleration)
+[![Build Status](https://travis-ci.org/willowsierra/PyAPT/?branch=master)](https://travis-ci.org/willowsierra/PyAPT)
 
 # Documentation for PyAPT
 
