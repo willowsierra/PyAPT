@@ -8,6 +8,7 @@ import getpass
 import sys
 import time
 from subprocess import call
+from builtins import input
 
 DEFAULT_QUEUES = [
     'gaia.q', 'titan.q', 'zeus.q', 'chronos.q', 'all.q', 'bigmem.q', 'gpu.q'
@@ -41,10 +42,6 @@ def query_yes_no(question, default="yes"):
         raise ValueError("invalid default answer: '%s'" % default)
 
     while True:
-        try:
-            input = raw_input
-        except NameError:
-            pass
         sys.stdout.write(question + prompt)
         choice = input().lower()
         if default is not None and choice == '':
