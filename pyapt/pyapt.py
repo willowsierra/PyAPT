@@ -8,13 +8,14 @@ import getpass
 import sys
 import time
 from subprocess import call
-from builtins import input
 
 DEFAULT_QUEUES = [
     'gaia.q', 'titan.q', 'zeus.q', 'chronos.q', 'all.q', 'bigmem.q', 'gpu.q'
 ]
 DEFAULT_TMP_DIR = '/sequoia/data1/'
 MAX_JOBS = 100
+
+compat_input = input if sys.version_info[0] >= 3 else raw_input
 
 
 def generate_key():
@@ -43,7 +44,7 @@ def query_yes_no(question, default="yes"):
 
     while True:
         sys.stdout.write(question + prompt)
-        choice = input().lower()
+        choice = compat_input().lower()
         if default is not None and choice == '':
             return valid[default]
         elif choice in valid:
